@@ -6,3 +6,5 @@ urn:cite:hmt:vaimg.VA181RN-0352@0.768,0.3862,0.035,0.0233
 urn:cite:hmt:vaimg.VA181RN-0352@0.704,0.4493,0.025,0.0158
 - also on B20
 urn:cite:hmt:vaimg.VA181RN-0352@0.756,0.544,0.047,0.018
+
+- 182r there is a symbol out in the exterior 
