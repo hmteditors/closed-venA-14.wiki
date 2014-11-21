@@ -8,3 +8,5 @@ urn:cite:hmt:vaimg.VA181RN-0352@0.704,0.4493,0.025,0.0158
 urn:cite:hmt:vaimg.VA181RN-0352@0.756,0.544,0.047,0.018
 
 - 182r there is a symbol out in the exterior 
+
+- repeated line urn:cts:greekLit:tlg0012.tlg001.msA:14.147a, and it's marked with deletion dots as well as those weird hook shapes.
