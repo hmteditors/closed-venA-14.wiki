@@ -14,3 +14,4 @@ urn:cite:hmt:vaimg.VA181RN-0352@0.756,0.544,0.047,0.018
 - 183r G1, no start of scholion, but carrot thingy? do we mark that up?
 
 - how are  we tagging titles now?
+    * C19 tagging Histories?
