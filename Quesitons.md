@@ -15,3 +15,5 @@ urn:cite:hmt:vaimg.VA181RN-0352@0.756,0.544,0.047,0.018
 
 - how are  we tagging titles now?
     * C19 tagging Histories?
+
+- tagging the Olympians? H11
