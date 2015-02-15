@@ -19,6 +19,7 @@ urn:cite:hmt:vaimg.VA181RN-0352@0.756,0.544,0.047,0.018
 - tagging the Olympians? H11
 
 - indicating interior scholia marked by symbols
+
 symbol above δόσκεν: urn:cite:hmt:vaimg.VA188RN-0359@0.545,0.26,0.019,0.0113
 symbol above interior: urn:cite:hmt:vaimg.VA188RN-0359@0.12,0.2645,0.026,0.015
 symbol above τάνυσσαν: urn:cite:hmt:vaimg.VA188RN-0359@0.515,0.3989,0.016,0.0113
