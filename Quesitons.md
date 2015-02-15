@@ -24,3 +24,6 @@ symbol above δόσκεν: urn:cite:hmt:vaimg.VA188RN-0359@0.545,0.26,0.019,0.0
 symbol above interior: urn:cite:hmt:vaimg.VA188RN-0359@0.12,0.2645,0.026,0.015
 symbol above τάνυσσαν: urn:cite:hmt:vaimg.VA188RN-0359@0.515,0.3989,0.016,0.0113
 symbol above interior: urn:cite:hmt:vaimg.VA188RN-0359@0.114,0.3967,0.019,0.0143
+
+- Why?
+μᾶ^λλον: urn:cite:hmt:vaimg.VA189RN-0360@0.17,0.42,0.072,0.0278
