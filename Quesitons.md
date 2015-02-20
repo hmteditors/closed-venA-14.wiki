@@ -27,3 +27,5 @@ symbol above interior: urn:cite:hmt:vaimg.VA188RN-0359@0.114,0.3967,0.019,0.0143
 
 - Why?
 μᾶ^λλον: urn:cite:hmt:vaimg.VA189RN-0360@0.17,0.42,0.072,0.0278
+
+- F7 how to cite the quote thats in Od. 7.155 and 7.158
