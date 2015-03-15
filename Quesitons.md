@@ -1,4 +1,4 @@
-- **what to do about the 154.420 outside of the text**
+- **what to do about the 14.420 outside of the text**
 
 - B3 main - what to do with inaccurate quotes from Dindorf, G20main
 
